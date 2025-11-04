@@ -23,3 +23,8 @@ I am a passionate IT student at Xavier University, driven by a curiosity for tec
 - 🔭 I’m currently working on my final API project.
 
 Thanks for stopping by!
+
+## FUN FACT!
+- My hobbies are watching, reading, and collecting perfumes.
+- Rewatched Harry Potter for a countless times.
+- Online shopper addict
